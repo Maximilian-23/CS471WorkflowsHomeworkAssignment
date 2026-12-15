@@ -1,1 +1,2 @@
 C1 in [part_2_task_6] First partial commit
+C2 in [part_2_task_6] Second partial commit
