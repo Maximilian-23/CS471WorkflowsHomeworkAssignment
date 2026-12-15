@@ -1,0 +1,4 @@
+C1 in [part_2_task_6] First partial commit
+C2 in [part_2_task_6] Second partial commit
+C3 in [part_2_task_6] Third partial commit
+C4 in [part_2_task_6] Last partial commit
