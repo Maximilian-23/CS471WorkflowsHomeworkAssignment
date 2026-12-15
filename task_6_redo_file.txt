@@ -1,2 +1,3 @@
 C1 in [task_6_redo] First partial commit for task six (without traceability between commit and task)
 C2 in [task_6_redo] Second partial commit for task six (without traceability between commit and task)
+C3 in [task_6_redo] Last partial commit for task six (without traceability between commit and task)
